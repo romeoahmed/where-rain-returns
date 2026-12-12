@@ -1,0 +1,8 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 104
+PointerAlignment: Left
+AllowShortFunctionsOnASingleLine: Inline
+ObjCBlockIndentWidth: 4
+SeparateDefinitionBlocks: Always
+IncludeBlocks: Regroup

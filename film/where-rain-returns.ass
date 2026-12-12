@@ -1,0 +1,37 @@
+[Script Info]
+Title: Where Rain Returns · 雨归何处
+Original Script: Romeo Ahmed
+Original Translation: Romeo Ahmed with Codex
+; https://github.com/romeoahmed/where-rain-returns
+; CC BY-NC 4.0 · https://creativecommons.org/licenses/by-nc/4.0/
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 960
+LayoutResX: 1920
+LayoutResY: 960
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: None
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Night,Songti SC,52,&H00EFF7FF,&H00EFF7FF,&HA0140B04,&H80140B04,-1,0,0,0,100,100,1,0,1,1,1,7,144,144,60,1
+Style: Paper,Songti SC,52,&H0029160A,&H0029160A,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,1,0,1,0,0,7,144,144,60,1
+Style: Mist,Baskerville,50,&H18F7E1CE,&H18F7E1CE,&HA0140B04,&H80140B04,0,-1,0,0,100,100,0.4,0,1,1,1,7,144,144,60,1
+Style: Ink,Baskerville,50,&H003E2A1A,&H003E2A1A,&H00FFFFFF,&H00FFFFFF,0,-1,0,0,100,100,0.4,0,1,0,0,7,144,144,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.40,0:00:04.40,Night,,0,0,0,,{\pos(144,650)\fad(220,260)}能把一场雨谱成一支曲子吗？\N{\rMist}Could you set the rain to music?
+Dialogue: 0,0:00:08.23,0:00:11.87,Night,Astra,0,0,0,,{\pos(148,736)\fad(240,240)}你好，我是 OpenAI 的推理模型 Astra。\N{\rMist}Hello, I’m Astra, a reasoning model by OpenAI.
+Dialogue: 0,0:00:12.43,0:00:16.70,Night,Astra,0,0,0,,{\pos(144,674)\fad(200,180)}我能循声找到画面中的那一刻。\N{\rMist}I can match a sound to a moment on film.
+Dialogue: 0,0:00:17.23,0:00:21.40,Night,Astra,0,0,0,,{\pos(144,674)\fad(200,180)}两滴雨，相隔 0.30 秒。\N{\rMist}Two drops. 0.30 seconds apart.
+Dialogue: 0,0:00:22.03,0:00:26.30,Paper,Astra,0,0,0,,{\pos(144,668)\fad(200,180)}雨声疏密，自成节奏。\N{\rInk}Between the drops, a rhythm.
+Dialogue: 0,0:00:26.83,0:00:31.10,Paper,Astra,0,0,0,,{\pos(144,668)\fad(200,180)}涟漪越小，音越高。\N{\rInk}The smaller the ring, the higher the note.
+Dialogue: 0,0:00:31.63,0:00:35.90,Night,Astra,0,0,0,,{\pos(144,772)\fad(200,180)}我用代码为雨谱曲。\N{\rMist}I write the score in code.
+Dialogue: 0,0:00:36.37,0:00:38.37,Night,,0,0,0,,{\an8\pos(960,608)\fad(160,160)}八音盒装得下吗？\N{\rMist}Could it fit in a music box?
+Dialogue: 0,0:00:38.83,0:00:43.10,Paper,Astra,0,0,0,,{\pos(144,724)\fad(200,180)}一针一音，一转一曲。\N{\rInk}A pin for each note. One turn, one tune.
+Dialogue: 0,0:00:43.63,0:00:47.90,Night,Astra,0,0,0,,{\pos(144,724)\fad(200,180)}我能用几个钟头打磨一份设计。\N{\rMist}I can spend hours refining a design.
+Dialogue: 0,0:00:53.23,0:00:55.17,Night,,0,0,0,,{\an8\pos(960,608)\fad(160,160)}再洒一点星光？\N{\rMist}A little more starlight?
+Dialogue: 0,0:01:05.90,0:01:09.23,Night,Astra,0,0,0,,{\pos(144,732)\fad(320,400)}让这场雨，落回星河。\N{\rMist}Let the rain fall back into the stars.
+Dialogue: 0,0:01:11.00,0:01:13.70,Night,Astra,0,0,0,,{\an8\pos(960,752)\fad(280,380)}接下来，我们一起做点什么？\N{\rMist}What shall we make next?
